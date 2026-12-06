@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Gapiruvchi Soat</string>
+    <string name="accessibility_service_label">Gapiruvchi Soat (Ovoz tugmasi)</string>
+    <string name="accessibility_service_description">Ovozni ko\'tarish tugmasini bosib turganda vibratsiya berib hozirgi vaqtni o\'zbek tilida aytib beradi.</string>
+</resources>
